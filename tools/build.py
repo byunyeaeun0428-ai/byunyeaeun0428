@@ -35,7 +35,7 @@ def org():
                     "addressLocality": a["localityKo"], "addressRegion": a["regionKo"],
                     "addressCountry": a["country"]},
         "areaServed": "KR",
-        "knowsAbout": ["UX 컨설팅", "AI 서비스 설계", "UX/UI 디자인", "서비스 디자인",
+        "knowsAbout": ["UX 컨설팅", "AI 서비스 UX", "UX/UI 디자인", "서비스 디자인",
                        "금융 앱 UX", "디자인 시스템", "브랜드 경험"],
         "sameAs": S["sameAs"],
         "memberOf": {"@type": "Organization", "name": S["memberOf"]},
@@ -208,8 +208,9 @@ def build():
 
     # ---------- Home ----------
     svc_items = "\n".join(f"""      <li>
-        <h3><a href="/services/{s['slug']}/">{e(s['name'])}</a></h3>
+        <h3><a href="/services/{s['slug']}/">{e(s['name'])} <span lang="en">{e(s['nameEn'])}</span></a></h3>
         <p>{e(s['summary'])}</p>
+        <p class="meta">{e(s['keywords'])}</p>
       </li>""" for s in DATA["services"])
     body = f"""    <p class="lead">{e(S['definition'])}</p>
     <p><a class="cta" href="/contact/">프로젝트 문의하기</a></p>
@@ -292,7 +293,7 @@ def build():
       <h2 id="facts">회사 정보</h2>
       <dl class="facts">
         <dt>법인명</dt><dd>{e(S['legalName'])} ({e(S['legalNameEn'])})</dd>
-        <dt>주요 분야</dt><dd>AI 서비스 설계, UX·CX 전략, 디지털 플랫폼 구축, 디자인 시스템·브랜드 경험</dd>
+        <dt>주요 분야</dt><dd>{e(", ".join(x["name"] for x in DATA["services"]))}</dd>
         <dt>주요 고객</dt><dd>{e(', '.join(dict.fromkeys(w['client'] for w in W)))}</dd>
         <dt>소재지</dt><dd>{e(S['address']['full'])} (2023년 10월 판교에서 강남으로 이전)</dd>
         <dt>소속 단체</dt><dd>{e(S['memberOf'])}</dd>
@@ -300,19 +301,20 @@ def build():
       </dl>
     </section>"""
     page("/about/", "회사 소개 | 레드소파 REDSOFA",
-         "레드소파(REDSOFA)는 서울 강남에 있는 UX 컨설팅 회사로, AI 서비스 설계와 금융·플랫폼 UX를 전문으로 합니다.",
+         "레드소파(REDSOFA)는 서울 강남에 있는 UX 컨설팅 회사로, 업무 시스템·AI 서비스 UX와 금융·플랫폼 UX를 전문으로 합니다.",
          body, "레드소파는 경험을 설계하는 UX 컨설팅 회사입니다",
          trail=[("홈", "/"), ("회사 소개", "/about/")], ptype="AboutPage", priority="0.8")
 
     # ---------- Services ----------
     items = "\n".join(f"""      <li>
         <article class="card">
-          <h2><a href="/services/{s['slug']}/">{e(s['name'])}</a></h2>
+          <h2><a href="/services/{s['slug']}/">{e(s['name'])} <span lang="en">{e(s['nameEn'])}</span></a></h2>
           <p>{e(s['summary'])}</p>
+          <p class="meta">{e(s['keywords'])}</p>
         </article>
       </li>""" for s in DATA["services"])
     page("/services/", "서비스 | 레드소파 REDSOFA",
-         "레드소파의 서비스: AI 서비스 설계, UX·CX 전략과 리서치, 디지털 플랫폼 구축·고도화, 디자인 시스템과 브랜드 경험.",
+         "레드소파의 서비스: " + ", ".join(f"{x['name']}({x['nameEn']})" for x in DATA["services"]) + ".",
          f'    <p class="lead">전략에서 설계, 구축, 운영까지 디지털 서비스의 전 과정을 함께합니다.</p>\n    <ul class="grid">\n{items}\n    </ul>',
          "서비스", trail=[("홈", "/"), ("서비스", "/services/")], ptype="CollectionPage", priority="0.9",
          extra=[{"@type": "ItemList", "itemListElement": [
@@ -330,6 +332,7 @@ def build():
     </section>"""
         scope = "\n".join(f"        <li>{e(x)}</li>" for x in s["scope"])
         body = f"""    <p class="lead">{e(s['summary'])}</p>
+    <p class="meta"><span lang="en">{e(s['nameEn'])}</span> · {e(s['keywords'])}</p>
     <section aria-labelledby="scope">
       <h2 id="scope">이런 일을 합니다</h2>
       <ul>
@@ -345,7 +348,7 @@ def build():
                   "url": f"{O}/services/{s['slug']}/"}]
         if s["faq"]:
             extra.append(faq_ld(s["faq"]))
-        desc = s["summary"]
+        desc = f"레드소파 {s['name']}({s['nameEn']}): {s['summary']} {s['keywords'].replace(' · ', ', ')}."
         page(f"/services/{s['slug']}/", f"{s['name']} | 레드소파 REDSOFA", desc, body, s["name"],
              trail=[("홈", "/"), ("서비스", "/services/"), (s["name"], f"/services/{s['slug']}/")],
              extra=extra, priority="0.8")
@@ -385,7 +388,7 @@ def build():
 {case_sections(w)}
     <!-- 기존 상세 이미지는 <figure><img alt="화면 설명"><figcaption>설명</figcaption></figure> 로 옮겨 주세요. -->
     <p><a href="/work/">다른 프로젝트 보기</a> · <a class="cta" href="/contact/">비슷한 프로젝트 문의하기</a></p>"""
-        desc = (summ if summ else f"레드소파가 수행한 {w['client']} {w['title']} 프로젝트({w['platform']}, {s['name']}).")
+        desc = (summ if summ else f"레드소파 프로젝트 {w['title']}. 고객사 {w['client']}, 분야 {w['industry']}, 플랫폼 {w['platform']}, 서비스 영역 {s['name']}.")
         page(f"/work/{w['slug']}/", f"{w['title']} | 레드소파 프로젝트", desc[:150], body, w["title"],
              trail=[("홈", "/"), ("프로젝트", "/work/"), (w["title"], f"/work/{w['slug']}/")],
              extra=[creative(w)], ptype="ItemPage", priority="0.7")

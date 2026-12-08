@@ -30,70 +30,299 @@
   },
   "services": [
     {
-      "slug": "ai-service-design",
-      "name": "AI 서비스 설계",
-      "nameEn": "AI Service Design",
-      "summary": "생성형 AI, 콜봇, AI 운영 도구처럼 AI가 들어간 서비스를 사용자가 실제로 쓰고 운영자가 관리할 수 있도록 설계합니다.",
-      "scope": ["AI 서비스 기획과 사용자 시나리오 설계", "AI 운영·관리 도구(Admin) UX/UI", "콜봇·챗봇 대화 시나리오와 응답 관리 화면 설계", "AI 결과의 시각화와 설명 가능한 화면 설계"],
+      "slug": "ux-consulting",
+      "name": "UX 컨설팅",
+      "nameEn": "UX Consulting",
+      "keywords": "UX 진단 · 사용자 리서치 · 서비스 전략",
+      "summary": "UX 진단과 사용자 리서치로 문제를 정의하고, 비즈니스 목표에 맞는 서비스 전략과 개선 방향을 제시합니다.",
+      "scope": [
+        "UX 진단과 사용성 평가",
+        "사용자 리서치·분석",
+        "UX/CX 전략 수립",
+        "온·오프라인 통합 서비스 디자인 컨설팅"
+      ],
       "faq": [
-        {"q": "AI 서비스 UX는 일반 웹·앱 UX와 무엇이 다른가요?", "a": "AI의 응답이 매번 달라질 수 있으므로, 결과를 확인·수정·관리하는 흐름과 운영자가 시나리오를 관리하는 도구까지 함께 설계해야 합니다. 레드소파는 사용자 화면과 운영 도구를 하나의 서비스로 묶어 설계합니다."},
-        {"q": "어떤 AI 프로젝트 경험이 있나요?", "a": "IBK기업은행 AI Hub, SKT AICC 콜봇 시스템, 신한 AI NEO 시각화 고도화, 웅진씽크빅 AI 기반 신규 서비스 등 금융·통신·교육 분야의 AI 서비스를 설계했습니다."}
+        {
+          "q": "UX 전략 프로젝트는 어떤 산출물을 만드나요?",
+          "a": "리서치 결과와 문제 정의, 목표 고객 경험, 서비스 구조와 우선순위 로드맵을 만들고, 이를 설계·구축 단계의 기준으로 사용합니다."
+        }
       ]
     },
     {
-      "slug": "ux-cx-strategy",
-      "name": "UX·CX 전략과 리서치",
-      "nameEn": "UX & CX Strategy",
-      "summary": "사용자 리서치와 비즈니스 분석으로 문제를 정의하고, 온·오프라인을 잇는 고객 경험 전략과 서비스 구조를 수립합니다.",
-      "scope": ["사용자 리서치·분석과 서비스 기획", "UX/CX 전략 수립", "온라인 비즈니스·마케팅 전략 기획", "온·오프라인 통합 서비스 디자인 컨설팅"],
+      "slug": "digital-product",
+      "name": "디지털 프로덕트",
+      "nameEn": "Digital Product",
+      "keywords": "서비스 UI · 디자인 시스템 · 고도화",
+      "summary": "웹·앱 서비스의 구조와 UI를 설계하고 디자인 시스템으로 확장합니다.",
+      "scope": [
+        "웹·모바일·앱 UX/UI 설계와 고도화",
+        "GUI 통합 스타일 가이드·디자인 시스템 구축",
+        "이커머스·금융 서비스 구축",
+        "퍼블리싱과 연간 운영"
+      ],
       "faq": [
-        {"q": "UX 전략 프로젝트는 어떤 산출물을 만드나요?", "a": "리서치 결과와 문제 정의, 목표 고객 경험, 서비스 구조와 우선순위 로드맵을 만들고, 이를 설계·구축 단계의 기준으로 사용합니다."}
+        {
+          "q": "금융 앱 프로젝트 경험이 있나요?",
+          "a": "신한 SOL, KB Liiv Next, BNK부산은행 기업뱅킹, 신영증권 MTS와 비대면 계좌개설 등 은행·증권 서비스를 설계했습니다."
+        }
       ]
     },
     {
-      "slug": "digital-platform",
-      "name": "디지털 플랫폼 구축·고도화",
-      "nameEn": "Digital Platform UX/UI",
-      "summary": "금융·커머스·기업 플랫폼의 웹, 모바일 앱, 키오스크를 설계·디자인·퍼블리싱하고, 오픈 이후 운영과 개선까지 맡습니다.",
-      "scope": ["웹·모바일·앱 UX/UI 설계와 개선", "이커머스·금융 서비스 구축", "기업·브랜드 사이트 구축", "솔루션·SI 프로젝트 UX", "퍼블리싱과 연간 운영"],
+      "slug": "enterprise-ai-ux",
+      "name": "업무 시스템·AI 서비스 UX",
+      "nameEn": "Enterprise & AI UX",
+      "keywords": "업무 시스템 · AI 서비스 UX · 대시보드",
+      "summary": "업무 시스템과 AI 서비스의 복잡한 흐름을 쓰기 쉬운 경험으로 설계합니다.",
+      "scope": [
+        "AI 서비스 기획과 사용자 시나리오 설계",
+        "AI 운영·관리 도구(Admin) UX/UI",
+        "콜봇·챗봇 시나리오와 응답 관리 화면 설계",
+        "업무 시스템·대시보드와 데이터 시각화"
+      ],
       "faq": [
-        {"q": "금융 앱 프로젝트 경험이 있나요?", "a": "신한 SOL, KB Liiv Next, BNK부산은행 기업뱅킹, 신영증권 MTS와 비대면 계좌개설 등 은행·증권 서비스를 설계했습니다."}
+        {
+          "q": "AI 서비스 UX는 일반 웹·앱 UX와 무엇이 다른가요?",
+          "a": "AI의 응답이 매번 달라질 수 있으므로, 결과를 확인·수정·관리하는 흐름과 운영자가 시나리오를 관리하는 도구까지 함께 설계해야 합니다. 레드소파는 사용자 화면과 운영 도구를 하나의 서비스로 묶어 설계합니다."
+        },
+        {
+          "q": "어떤 AI 프로젝트 경험이 있나요?",
+          "a": "IBK기업은행 AI Hub, SKT AICC 콜봇 시스템, 신한 AI NEO 시각화 고도화, 웅진씽크빅 AI 기반 신규 서비스 등 금융·통신·교육 분야의 AI 서비스를 설계했습니다."
+        }
       ]
     },
     {
-      "slug": "design-system-brand-experience",
-      "name": "디자인 시스템과 브랜드 경험",
-      "nameEn": "Design System & Brand Experience",
-      "summary": "GUI 스타일 가이드와 디자인 시스템, 브랜드 아이덴티티, 인터랙션·모션까지 브랜드가 모든 접점에서 일관되게 경험되도록 만듭니다.",
-      "scope": ["GUI 통합 스타일 가이드·디자인 시스템 구축", "브랜드 아이덴티티 디자인·컨설팅", "통합 브랜드 가이드 시스템", "인터랙션·모션 그래픽 영상 제작"],
+      "slug": "brand-experience",
+      "name": "브랜드 경험",
+      "nameEn": "Brand Experience",
+      "keywords": "브랜드 사이트 · 캠페인 · 콘텐츠 경험",
+      "summary": "브랜드 메시지를 디지털 접점의 경험으로 연결합니다.",
+      "scope": [
+        "기업·브랜드 사이트 구축",
+        "캠페인·프로모션 사이트",
+        "브랜드 아이덴티티 디자인·컨설팅",
+        "인터랙션·모션 그래픽"
+      ],
+      "faq": []
+    },
+    {
+      "slug": "ai-creative",
+      "name": "AI 크리에이티브",
+      "nameEn": "AI Creative",
+      "keywords": "AI 콘텐츠 · 생성형 비주얼 · 영상",
+      "summary": "AI 기반 콘텐츠와 비주얼을 기획하고 제작합니다.",
+      "scope": [
+        "AI 기반 콘텐츠 기획·제작",
+        "생성형 비주얼 제작",
+        "AI 활용 영상 제작"
+      ],
       "faq": []
     }
   ],
   "work": [
-    {"slug": "ibk-ai-hub", "legacy": "p_ibk_aihub.html", "client": "IBK기업은행", "title": "IBK기업은행 AI Hub", "platform": "Web", "service": "ai-service-design", "industry": "금융", "summary": "AI 서비스 개발과 운영 과정의 수작업 중 단순·반복 작업을 효율적으로 처리할 수 있도록 UI/UX 환경을 직관적으로 구성했습니다.", "featured": true},
-    {"slug": "skt-aicc-callbot", "legacy": "p_skt_aicc.html", "client": "SK텔레콤", "title": "SKT AICC 콜봇 시스템 구축", "platform": "Web", "service": "ai-service-design", "industry": "통신", "summary": "인공지능 콜봇의 역할과 대응 시나리오를 관리하는 서비스로, 콜봇 운영 시 질문·답변·동작을 편리하게 관리할 수 있도록 구현했습니다.", "featured": true},
-    {"slug": "shinhan-ai-neo", "legacy": "p_shinhan_ai_neo.html", "client": "신한AI", "title": "신한 AI NEO 시각화 고도화", "platform": "Web", "service": "ai-service-design", "industry": "금융", "summary": "", "featured": true},
-    {"slug": "woongjin-thinkbig-ai", "legacy": "p_woongjin_thinkbig.html", "client": "웅진씽크빅", "title": "웅진씽크빅 AI 기반 신규 서비스 구축", "platform": "Tablet", "service": "ai-service-design", "industry": "교육", "summary": ""},
-    {"slug": "lb-protocol", "legacy": "p_lb_protocal.html", "client": "LB Protocol", "title": "LB Protocol 웹사이트 구축", "platform": "Web", "service": "digital-platform", "industry": "블록체인", "summary": "블록체인 기반으로 가맹점과 소비자를 연결하는 서비스로, 정보 전달이 쉬운 직관적인 사용성과 서비스 중심의 콘텐츠로 구현했습니다."},
-    {"slug": "bnk-busan-bank-corporate-banking", "legacy": "p_bnk_bank.html", "client": "BNK부산은행", "title": "부산은행 기업뱅킹 고도화", "platform": "Mobile", "service": "digital-platform", "industry": "금융", "summary": ""},
-    {"slug": "hyundai-hpoint-app", "legacy": "p_hpoint.html", "client": "현대백화점", "title": "현대백화점 H.Point 앱 고도화", "platform": "App", "service": "digital-platform", "industry": "커머스", "summary": ""},
-    {"slug": "shinhan-sol", "legacy": "p_shinhansol.html", "client": "신한은행", "title": "신한 SOL 신규 앱", "platform": "App", "service": "digital-platform", "industry": "금융", "summary": ""},
-    {"slug": "daelim-museum", "legacy": "p_daelimmuseum.html", "client": "대림문화재단", "title": "대림미술관·디뮤지엄·구슬모아당구장 개편", "platform": "Web / App / Kiosk", "service": "digital-platform", "industry": "문화", "summary": ""},
-    {"slug": "kb-liiv-next", "legacy": "p_kbliivnext.html", "client": "KB국민은행", "title": "KB Liiv Next", "platform": "Web", "service": "digital-platform", "industry": "금융", "summary": ""},
-    {"slug": "shinyoung-mts", "legacy": "p_shinyoung_mts.html", "client": "신영증권", "title": "신영증권 MTS·비대면 계좌개설", "platform": "Mobile", "service": "digital-platform", "industry": "금융", "summary": ""},
-    {"slug": "shinyoung-smarttree-fit", "legacy": "p_smartree_fit.html", "client": "신영증권", "title": "신영증권 SmartTree FIT", "platform": "Mobile / BX", "service": "design-system-brand-experience", "industry": "금융", "summary": ""},
-    {"slug": "ofmom-global-site", "legacy": "p_ofmom.html", "client": "오브맘", "title": "오브맘 글로벌 통합사이트 구축 컨설팅", "platform": "Web", "service": "ux-cx-strategy", "industry": "커머스", "summary": ""},
-    {"slug": "amorepacific-seongsu", "legacy": "p_amore.html", "client": "아모레퍼시픽", "title": "아모레 성수 체험관 브랜드 반응형 웹", "platform": "Web / Mobile", "service": "design-system-brand-experience", "industry": "뷰티", "summary": ""},
-    {"slug": "hanmi-science", "legacy": "p_hanmi_science.html", "client": "한미사이언스", "title": "한미사이언스 홈페이지 구축", "platform": "Web / Mobile", "service": "digital-platform", "industry": "제약", "summary": ""},
-    {"slug": "korcham-net", "legacy": "p_korchamnet.html", "client": "대한상공회의소", "title": "코참넷 사이트 제안", "platform": "Web / BX", "service": "ux-cx-strategy", "industry": "공공·단체", "summary": ""},
-    {"slug": "samsung-gmc", "legacy": "p_samsung_gmc.html", "client": "삼성", "title": "삼성 GMC 글로벌 마케팅 플랫폼 구축", "platform": "Web", "service": "digital-platform", "industry": "제조", "summary": ""}
+    {
+      "slug": "ibk-ai-hub",
+      "legacy": "p_ibk_aihub.html",
+      "client": "IBK기업은행",
+      "title": "IBK기업은행 AI Hub",
+      "platform": "Web",
+      "service": "enterprise-ai-ux",
+      "industry": "금융",
+      "summary": "AI 서비스 개발과 운영 과정의 수작업 중 단순·반복 작업을 효율적으로 처리할 수 있도록 UI/UX 환경을 직관적으로 구성했습니다.",
+      "featured": true
+    },
+    {
+      "slug": "skt-aicc-callbot",
+      "legacy": "p_skt_aicc.html",
+      "client": "SK텔레콤",
+      "title": "SKT AICC 콜봇 시스템 구축",
+      "platform": "Web",
+      "service": "enterprise-ai-ux",
+      "industry": "통신",
+      "summary": "인공지능 콜봇의 역할과 대응 시나리오를 관리하는 서비스로, 콜봇 운영 시 질문·답변·동작을 편리하게 관리할 수 있도록 구현했습니다.",
+      "featured": true
+    },
+    {
+      "slug": "shinhan-ai-neo",
+      "legacy": "p_shinhan_ai_neo.html",
+      "client": "신한AI",
+      "title": "신한 AI NEO 시각화 고도화",
+      "platform": "Web",
+      "service": "enterprise-ai-ux",
+      "industry": "금융",
+      "summary": "",
+      "featured": true
+    },
+    {
+      "slug": "woongjin-thinkbig-ai",
+      "legacy": "p_woongjin_thinkbig.html",
+      "client": "웅진씽크빅",
+      "title": "웅진씽크빅 AI 기반 신규 서비스 구축",
+      "platform": "Tablet",
+      "service": "enterprise-ai-ux",
+      "industry": "교육",
+      "summary": ""
+    },
+    {
+      "slug": "lb-protocol",
+      "legacy": "p_lb_protocal.html",
+      "client": "LB Protocol",
+      "title": "LB Protocol 웹사이트 구축",
+      "platform": "Web",
+      "service": "digital-product",
+      "industry": "블록체인",
+      "summary": "블록체인 기반으로 가맹점과 소비자를 연결하는 서비스로, 정보 전달이 쉬운 직관적인 사용성과 서비스 중심의 콘텐츠로 구현했습니다."
+    },
+    {
+      "slug": "bnk-busan-bank-corporate-banking",
+      "legacy": "p_bnk_bank.html",
+      "client": "BNK부산은행",
+      "title": "부산은행 기업뱅킹 고도화",
+      "platform": "Mobile",
+      "service": "digital-product",
+      "industry": "금융",
+      "summary": ""
+    },
+    {
+      "slug": "hyundai-hpoint-app",
+      "legacy": "p_hpoint.html",
+      "client": "현대백화점",
+      "title": "현대백화점 H.Point 앱 고도화",
+      "platform": "App",
+      "service": "digital-product",
+      "industry": "커머스",
+      "summary": ""
+    },
+    {
+      "slug": "shinhan-sol",
+      "legacy": "p_shinhansol.html",
+      "client": "신한은행",
+      "title": "신한 SOL 신규 앱",
+      "platform": "App",
+      "service": "digital-product",
+      "industry": "금융",
+      "summary": ""
+    },
+    {
+      "slug": "daelim-museum",
+      "legacy": "p_daelimmuseum.html",
+      "client": "대림문화재단",
+      "title": "대림미술관·디뮤지엄·구슬모아당구장 개편",
+      "platform": "Web / App / Kiosk",
+      "service": "digital-product",
+      "industry": "문화",
+      "summary": ""
+    },
+    {
+      "slug": "kb-liiv-next",
+      "legacy": "p_kbliivnext.html",
+      "client": "KB국민은행",
+      "title": "KB Liiv Next",
+      "platform": "Web",
+      "service": "digital-product",
+      "industry": "금융",
+      "summary": ""
+    },
+    {
+      "slug": "shinyoung-mts",
+      "legacy": "p_shinyoung_mts.html",
+      "client": "신영증권",
+      "title": "신영증권 MTS·비대면 계좌개설",
+      "platform": "Mobile",
+      "service": "digital-product",
+      "industry": "금융",
+      "summary": ""
+    },
+    {
+      "slug": "shinyoung-smarttree-fit",
+      "legacy": "p_smartree_fit.html",
+      "client": "신영증권",
+      "title": "신영증권 SmartTree FIT",
+      "platform": "Mobile / BX",
+      "service": "brand-experience",
+      "industry": "금융",
+      "summary": ""
+    },
+    {
+      "slug": "ofmom-global-site",
+      "legacy": "p_ofmom.html",
+      "client": "오브맘",
+      "title": "오브맘 글로벌 통합사이트 구축 컨설팅",
+      "platform": "Web",
+      "service": "ux-consulting",
+      "industry": "커머스",
+      "summary": ""
+    },
+    {
+      "slug": "amorepacific-seongsu",
+      "legacy": "p_amore.html",
+      "client": "아모레퍼시픽",
+      "title": "아모레 성수 체험관 브랜드 반응형 웹",
+      "platform": "Web / Mobile",
+      "service": "brand-experience",
+      "industry": "뷰티",
+      "summary": ""
+    },
+    {
+      "slug": "hanmi-science",
+      "legacy": "p_hanmi_science.html",
+      "client": "한미사이언스",
+      "title": "한미사이언스 홈페이지 구축",
+      "platform": "Web / Mobile",
+      "service": "brand-experience",
+      "industry": "제약",
+      "summary": ""
+    },
+    {
+      "slug": "korcham-net",
+      "legacy": "p_korchamnet.html",
+      "client": "대한상공회의소",
+      "title": "코참넷 사이트 제안",
+      "platform": "Web / BX",
+      "service": "ux-consulting",
+      "industry": "공공·단체",
+      "summary": ""
+    },
+    {
+      "slug": "samsung-gmc",
+      "legacy": "p_samsung_gmc.html",
+      "client": "삼성",
+      "title": "삼성 GMC 글로벌 마케팅 플랫폼 구축",
+      "platform": "Web",
+      "service": "digital-product",
+      "industry": "제조",
+      "summary": ""
+    }
   ],
   "news": [
-    {"date": "2024-05-01", "title": "B&O 성수 팝업스토어 관람", "summary": "마케팅 스터디로 뱅앤올룹슨과 아더에러 협업 에디션 팝업스토어를 관람했습니다."},
-    {"date": "2024-04-01", "title": "디자인 아트페어 관람", "summary": "회화, 디자인, 공예, 주얼리, 섬유, 도자 등 다양한 분야의 작가와 작품을 만나는 아트페어를 관람했습니다."},
-    {"date": "2023-12-01", "title": "사단법인 디지털기업협회 가입과 총회 참석", "summary": ""},
-    {"date": "2023-10-01", "title": "레드소파 본사 강남 이전", "summary": "2018년부터 함께한 판교 사무실에서 고객과 협업사에 더 가까운 강남 사무실로 이전했습니다."},
-    {"date": "2023-10-01", "title": "CMO 캠퍼스 블러썸미 15기 수강", "summary": "변화하는 고객·시장·사회에 대한 통찰을 공유하는 마케팅 커뮤니티 블러썸미 과정을 수강했습니다."},
-    {"date": "2023-06-01", "title": "UX 스터디와 북 리뷰", "summary": "제품, 브랜드, 서비스 분야의 사용자 경험 동향을 살피고 관련 서적을 읽고 소개하는 사내 스터디를 운영했습니다."}
+    {
+      "date": "2024-05-01",
+      "title": "B&O 성수 팝업스토어 관람",
+      "summary": "마케팅 스터디로 뱅앤올룹슨과 아더에러 협업 에디션 팝업스토어를 관람했습니다."
+    },
+    {
+      "date": "2024-04-01",
+      "title": "디자인 아트페어 관람",
+      "summary": "회화, 디자인, 공예, 주얼리, 섬유, 도자 등 다양한 분야의 작가와 작품을 만나는 아트페어를 관람했습니다."
+    },
+    {
+      "date": "2023-12-01",
+      "title": "사단법인 디지털기업협회 가입과 총회 참석",
+      "summary": ""
+    },
+    {
+      "date": "2023-10-01",
+      "title": "레드소파 본사 강남 이전",
+      "summary": "2018년부터 함께한 판교 사무실에서 고객과 협업사에 더 가까운 강남 사무실로 이전했습니다."
+    },
+    {
+      "date": "2023-10-01",
+      "title": "CMO 캠퍼스 블러썸미 15기 수강",
+      "summary": "변화하는 고객·시장·사회에 대한 통찰을 공유하는 마케팅 커뮤니티 블러썸미 과정을 수강했습니다."
+    },
+    {
+      "date": "2023-06-01",
+      "title": "UX 스터디와 북 리뷰",
+      "summary": "제품, 브랜드, 서비스 분야의 사용자 경험 동향을 살피고 관련 서적을 읽고 소개하는 사내 스터디를 운영했습니다."
+    }
   ]
 }

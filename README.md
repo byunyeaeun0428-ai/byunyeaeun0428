@@ -7,7 +7,7 @@ redsofa.co.kr 개편을 위한 정보구조(IA)와, 그 구조에 SEO·GEO(생�
 
 | 경로 | 설명 |
 | --- | --- |
-| `data/site.json` | 회사 정보, 서비스 4개, 프로젝트 17개, 소식. 콘텐츠는 여기서만 고칩니다 |
+| `data/site.json` | 회사 정보, 서비스 5개, 프로젝트 17개, 소식. 콘텐츠는 여기서만 고칩니다 |
 | `tools/build.py` | `data/site.json` → `public/` 생성 (Python 3, 외부 패키지 없음) |
 | `static/` | CSS, 404, 파비콘, 기본 OG 이미지(임시) |
 | `public/` | 빌드 결과. 웹 서버 문서 루트에 그대로 올립니다 |
@@ -23,10 +23,11 @@ cd public && python3 -m http.server 8000
 /                                   홈 (회사 정의, 문제, 서비스, 대표 AI 프로젝트, 방법론, 고객, 인사이트)
 /about/                             회사 소개 (AboutPage)
 /services/                          서비스 목록 (CollectionPage + ItemList)
-  /services/ai-service-design/                AI 서비스 설계 (Service + FAQPage)
-  /services/ux-cx-strategy/                   UX·CX 전략과 리서치
-  /services/digital-platform/                 디지털 플랫폼 구축·고도화
-  /services/design-system-brand-experience/   디자인 시스템과 브랜드 경험
+  /services/ux-consulting/       UX 컨설팅 (Service + FAQPage)
+  /services/digital-product/     디지털 프로덕트
+  /services/enterprise-ai-ux/    업무 시스템·AI 서비스 UX
+  /services/brand-experience/    브랜드 경험
+  /services/ai-creative/         AI 크리에이티브
 /work/                              프로젝트 목록, 서비스별 그룹 (CollectionPage + ItemList)
   /work/{slug}/                     프로젝트 상세 17개 (ItemPage + CreativeWork)
 /insights/                          인사이트와 소식 (기존 News)
@@ -36,7 +37,7 @@ cd public && python3 -m http.server 8000
 모든 페이지 공통: `lang="ko"`, 고유 title·description, canonical, OG/Twitter, `Organization`·`WebSite`·`WebPage`·`BreadcrumbList` JSON-LD,
 `header`/`nav`/`main`/`footer`/`address` 랜드마크, 페이지 주제를 담은 `h1` 1개, 크롤 가능한 `<a href>` 링크.
 
-루트 파일: `robots.txt`(검색·AI 크롤러 허용, sitemap 안내), `sitemap.xml`(27개 URL), `llms.txt`(AI용 사이트 요약),
+루트 파일: `robots.txt`(검색·AI 크롤러 허용, sitemap 안내), `sitemap.xml`(28개 URL), `llms.txt`(AI용 사이트 요약),
 `.htaccess`(http/non-www → https://www 301, 기존 `/html/*.html` → 새 URL 301).
 
 ## 배포 전에 채워야 할 것
