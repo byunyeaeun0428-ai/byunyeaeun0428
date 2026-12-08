@@ -297,7 +297,7 @@ def build():
         <dt>주요 고객</dt><dd>{e(', '.join(dict.fromkeys(w['client'] for w in W)))}</dd>
         <dt>소재지</dt><dd>{e(S['address']['full'])} (2023년 10월 판교에서 강남으로 이전)</dd>
         <dt>소속 단체</dt><dd>{e(S['memberOf'])}</dd>
-        <!-- TODO(사실 확인): 설립연도, 대표자명, 임직원 수를 넣어 주세요. AI 검색이 회사를 소개할 때 가장 많이 인용하는 정보입니다. -->
+        <!-- TODO(사실 확인): 대표자명, 임직원 수를 넣으면 AI 검색이 회사를 소개할 때 인용하기 좋습니다. 설립연도는 넣지 않습니다. -->
       </dl>
     </section>"""
     page("/about/", "회사 소개 | 레드소파 REDSOFA",
