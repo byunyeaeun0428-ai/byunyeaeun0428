@@ -1,0 +1,33 @@
+# 검색엔진과 AI 검색(답변 인용) 크롤러를 허용합니다.
+# 모델 학습용 수집을 막으려면 GPTBot, Google-Extended, ClaudeBot, CCBot 블록을 Disallow: / 로 바꾸세요.
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://www.redsofa.co.kr/sitemap.xml

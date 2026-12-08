@@ -1,0 +1,40 @@
+# 레드소파 (REDSOFA)
+
+> 레드소파는 금융·통신·커머스·문화 분야 기업의 비즈니스 문제를 이해하고, AI 서비스와 디지털 경험을 전략부터 설계·구축·운영까지 함께 만드는 UX 컨설팅 회사입니다.
+
+- 법인명: (주)레드소파 (REDSOFA Co.,Ltd)
+- 주소: 서울특별시 강남구 강남대로 364 미왕빌딩 1509호
+- 연락처: 02-6080-2341, redsofa@redsofa.co.kr
+
+## 서비스
+
+- [AI 서비스 설계](https://www.redsofa.co.kr/services/ai-service-design/): 생성형 AI, 콜봇, AI 운영 도구처럼 AI가 들어간 서비스를 사용자가 실제로 쓰고 운영자가 관리할 수 있도록 설계합니다.
+- [UX·CX 전략과 리서치](https://www.redsofa.co.kr/services/ux-cx-strategy/): 사용자 리서치와 비즈니스 분석으로 문제를 정의하고, 온·오프라인을 잇는 고객 경험 전략과 서비스 구조를 수립합니다.
+- [디지털 플랫폼 구축·고도화](https://www.redsofa.co.kr/services/digital-platform/): 금융·커머스·기업 플랫폼의 웹, 모바일 앱, 키오스크를 설계·디자인·퍼블리싱하고, 오픈 이후 운영과 개선까지 맡습니다.
+- [디자인 시스템과 브랜드 경험](https://www.redsofa.co.kr/services/design-system-brand-experience/): GUI 스타일 가이드와 디자인 시스템, 브랜드 아이덴티티, 인터랙션·모션까지 브랜드가 모든 접점에서 일관되게 경험되도록 만듭니다.
+
+## 프로젝트
+
+- [IBK기업은행 AI Hub](https://www.redsofa.co.kr/work/ibk-ai-hub/): IBK기업은행, 금융, Web. AI 서비스 개발과 운영 과정의 수작업 중 단순·반복 작업을 효율적으로 처리할 수 있도록 UI/UX 환경을 직관적으로 구성했습니다.
+- [SKT AICC 콜봇 시스템 구축](https://www.redsofa.co.kr/work/skt-aicc-callbot/): SK텔레콤, 통신, Web. 인공지능 콜봇의 역할과 대응 시나리오를 관리하는 서비스로, 콜봇 운영 시 질문·답변·동작을 편리하게 관리할 수 있도록 구현했습니다.
+- [신한 AI NEO 시각화 고도화](https://www.redsofa.co.kr/work/shinhan-ai-neo/): 신한AI, 금융, Web
+- [웅진씽크빅 AI 기반 신규 서비스 구축](https://www.redsofa.co.kr/work/woongjin-thinkbig-ai/): 웅진씽크빅, 교육, Tablet
+- [LB Protocol 웹사이트 구축](https://www.redsofa.co.kr/work/lb-protocol/): LB Protocol, 블록체인, Web. 블록체인 기반으로 가맹점과 소비자를 연결하는 서비스로, 정보 전달이 쉬운 직관적인 사용성과 서비스 중심의 콘텐츠로 구현했습니다.
+- [부산은행 기업뱅킹 고도화](https://www.redsofa.co.kr/work/bnk-busan-bank-corporate-banking/): BNK부산은행, 금융, Mobile
+- [현대백화점 H.Point 앱 고도화](https://www.redsofa.co.kr/work/hyundai-hpoint-app/): 현대백화점, 커머스, App
+- [신한 SOL 신규 앱](https://www.redsofa.co.kr/work/shinhan-sol/): 신한은행, 금융, App
+- [대림미술관·디뮤지엄·구슬모아당구장 개편](https://www.redsofa.co.kr/work/daelim-museum/): 대림문화재단, 문화, Web / App / Kiosk
+- [KB Liiv Next](https://www.redsofa.co.kr/work/kb-liiv-next/): KB국민은행, 금융, Web
+- [신영증권 MTS·비대면 계좌개설](https://www.redsofa.co.kr/work/shinyoung-mts/): 신영증권, 금융, Mobile
+- [신영증권 SmartTree FIT](https://www.redsofa.co.kr/work/shinyoung-smarttree-fit/): 신영증권, 금융, Mobile / BX
+- [오브맘 글로벌 통합사이트 구축 컨설팅](https://www.redsofa.co.kr/work/ofmom-global-site/): 오브맘, 커머스, Web
+- [아모레 성수 체험관 브랜드 반응형 웹](https://www.redsofa.co.kr/work/amorepacific-seongsu/): 아모레퍼시픽, 뷰티, Web / Mobile
+- [한미사이언스 홈페이지 구축](https://www.redsofa.co.kr/work/hanmi-science/): 한미사이언스, 제약, Web / Mobile
+- [코참넷 사이트 제안](https://www.redsofa.co.kr/work/korcham-net/): 대한상공회의소, 공공·단체, Web / BX
+- [삼성 GMC 글로벌 마케팅 플랫폼 구축](https://www.redsofa.co.kr/work/samsung-gmc/): 삼성, 제조, Web
+
+## 회사
+
+- [회사 소개](https://www.redsofa.co.kr/about/)
+- [인사이트와 소식](https://www.redsofa.co.kr/insights/)
+- [문의·오시는 길](https://www.redsofa.co.kr/contact/)
