@@ -160,12 +160,27 @@ def creative(w):
             "creator": {"@id": ORG_ID}, "inLanguage": "ko-KR",
             "about": SVC[w["service"]]["name"], "genre": w["industry"],
             "mentions": {"@type": "Organization", "name": w["client"]},
-            **({"description": w["summary"]} if w["summary"] else {})}
+            **({"description": w["summary"]} if w["summary"] else {}),
+            **({"temporalCoverage": w["period"]} if w.get("period") else {}),
+            **({"abstract": "과제: " + w["challenge"]} if w.get("challenge") else {}),
+            **({"text": " ".join(f"{label}: {w[k]}" for k, label, _ in CASE[1:] if w.get(k))
+                + (f" 레드소파 역할: {w['role']}" if w.get("role") else "")}
+               if any(w.get(k) for k, _, _ in CASE[1:]) or w.get("role") else {})}
 
 
 CASE = [("challenge", "과제", "고객이 해결하려던 비즈니스·사용자 문제"),
         ("approach", "접근 방법", "리서치·설계·디자인에서 한 핵심 결정 2~3가지"),
         ("result", "결과", "오픈 시점, 개선 지표(가능하면 수치), 고객 반응")]
+
+
+def facts_extra(w):
+    out = []
+    for key, label, hint in [("period", "기간", "수행 기간(예: 2024.03–2024.09)"), ("role", "역할", "레드소파의 역할(예: UX 컨설팅 · UI 디자인 · 퍼블리싱)")]:
+        if w.get(key):
+            out.append(f"      <dt>{label}</dt><dd>{e(w[key])}</dd>")
+        else:
+            out.append(f'      <!-- TODO(사실 확인): data/site.json 의 "{key}" 에 {hint} -->')
+    return "\n".join(out)
 
 
 def case_sections(w):
@@ -383,7 +398,7 @@ def build():
       <dt>산업</dt><dd>{e(w['industry'])}</dd>
       <dt>플랫폼</dt><dd>{e(w['platform'])}</dd>
       <dt>서비스</dt><dd><a href="/services/{s['slug']}/">{e(s['name'])}</a></dd>
-      <!-- TODO(사실 확인): 수행 기간(예: 2024.03–2024.09), 레드소파의 역할(기획/디자인/퍼블리싱) -->
+{facts_extra(w)}
     </dl>
 {case_sections(w)}
     <!-- 기존 상세 이미지는 <figure><img alt="화면 설명"><figcaption>설명</figcaption></figure> 로 옮겨 주세요. -->
@@ -484,7 +499,9 @@ Sitemap: {O}/sitemap.xml
     # llms.txt
     svc = "\n".join(f"- [{s['name']}]({O}/services/{s['slug']}/): {s['summary']}" for s in DATA["services"])
     wk = "\n".join(f"- [{w['title']}]({O}/work/{w['slug']}/): {w['client']}, {w['industry']}, {w['platform']}"
-                   + (f". {w['summary']}" if w["summary"] else "") for w in W)
+                   + (f". {w['summary']}" if w["summary"] else "")
+                   + "".join(f" {label}: {w[k]}" for k, label in [("role", "역할"), ("challenge", "과제"), ("approach", "접근"), ("result", "결과")] if w.get(k))
+                   for w in W)
     open(os.path.join(OUT, "llms.txt"), "w", encoding="utf-8").write(f"""# {S['name']} ({S['brand']})
 
 > {S['definition']}

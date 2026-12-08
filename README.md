@@ -51,3 +51,27 @@ HTML 안의 `<!-- TODO(...) -->` 주석을 검색하세요.
 - **우편번호**: `site.json`의 `address.postalCode`
 - **AI 크롤러 정책**: `robots.txt`는 학습용 크롤러(GPTBot, Google-Extended, ClaudeBot, CCBot)까지 허용합니다. 학습을 막으려면 해당 블록을 `Disallow: /`로 바꾸세요
 - 배포 후 Google Search Console, 네이버 서치어드바이저에 sitemap 제출
+
+## 프로젝트 상세(Work) 페이지 규칙: AI 검색에 걸러지지 않게
+
+메인 시안에서 대표 케이스의 과제·역할·성과를 뺐기 때문에, 이 정보는 상세 페이지에 반드시 들어가야 합니다.
+상세에만 있어도 AI 검색은 읽을 수 있습니다. 아래 조건을 지키면 걸러지는 장치는 없습니다.
+
+`data/site.json`의 각 `work` 항목에 다음 필드를 채우면 상세 페이지 HTML, `CreativeWork` JSON-LD, `llms.txt`에 함께 들어갑니다.
+
+| 필드 | HTML | JSON-LD | llms.txt |
+| --- | --- | --- | --- |
+| `summary` | 리드 문단 | `description` | 포함 |
+| `period` | 기간 (dl) | `temporalCoverage` | – |
+| `role` | 역할 (dl) | `text` | 포함 |
+| `challenge` | 과제 섹션 (h2) | `abstract` | 포함 |
+| `approach` | 접근 방법 섹션 (h2) | `text` | 포함 |
+| `result` | 결과 섹션 (h2) | `text` | 포함 |
+
+디자인·개발 시 지켜야 할 것:
+
+- 과제·역할·성과는 **이미지 안 글자가 아닌 HTML 텍스트**로 둡니다. 화면 캡처 이미지는 `figure` + 설명형 `alt`로 별도 배치합니다.
+- **처음부터 펼쳐진 상태**로 보여 줍니다. 탭, 아코디언, '더보기', 호버로만 보이는 구조에 넣지 않습니다. 접힌 내용은 AI가 덜 중요하게 보거나 놓칠 수 있습니다.
+- 클라이언트 JS로 나중에 불러오지 않고 **서버가 보내는 HTML에 바로** 들어가야 합니다. 많은 AI 크롤러는 JS를 실행하지 않습니다.
+- 상세 페이지에 `noindex`를 넣지 않고, `robots.txt`에서 `/work/`를 막지 않습니다. 비밀유지 계약으로 공개가 어려운 수치는 비율·범위로 바꿔 씁니다.
+- 메인·목록·서비스 페이지에서 상세로 가는 **`<a href>` 링크**를 유지합니다. 링크가 없으면 크롤러가 상세 페이지를 찾기 어렵습니다(`sitemap.xml`에도 포함되어 있음).
